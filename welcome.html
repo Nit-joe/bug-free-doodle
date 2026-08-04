@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nasreen Rukiya ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <h1>HAPPY BIRTHDAY ❤️</h1>
+
+        <h2>Nasreen Rukiya</h2>
+
+        <p>
+            Every smile of yours makes the world brighter.
+            Today is your special day, and I hope this little surprise
+            brings happiness to your heart.
+        </p>
+
+        <a href="spiderman.html">
+            <button id="startBtn">Start Surprise 🎁</button>
+        </a>
+
+    </section>
+
+    <section class="gallery">
+        <img src="images/photo1.jpg" alt="Photo 1" width="250">
+        <img src="images/photo2.jpg" alt="Photo 2" width="250">
+        <img src="images/photo3.jpg" alt="Photo 3" width="250">
+        <img src="images/photo4.jpg" alt="Photo 4" width="250">
+    </section>
+
+    <!-- Background Music -->
+   <audio id="Music" autoplay loop>
+    <source src="music/music.mp3" type="audio/mp3">
+</audio>
+
+<script>
+window.addEventListener("load", function(){
+    let music = document.getElementById("Music");
+    music.volume = 0.5;
+    music.play();
+});
+
+</script>
+<script>
+function playMusic(){
+    document.getElementById("Music").play();
+}
+</script>
+
+</body>
+</html>

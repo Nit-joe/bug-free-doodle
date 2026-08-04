@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Surprise ❤️</title>
+
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background-image:url("images/background.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+.box{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    width:350px;
+}
+
+input{
+    width:90%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#error{
+    color:#ff5a5a;
+    margin-top:15px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+<h2>🎁 Secret Birthday Surprise</h2>
+
+<p>Who is your favourite superhero?</p>
+
+<input type="text" id="answer" placeholder="Enter answer">
+
+<br>
+
+<button onclick="checkAnswer()">Continue</button>
+
+<p id="error"></p>
+
+</div>
+
+<script>
+function checkAnswer(){
+
+    const answer = document
+        .getElementById("answer")
+        .value
+        .trim()
+        .toLowerCase();
+
+    if(answer === "spiderman"){
+        window.location.href = "index.html";
+    }else{
+        document.getElementById("error").innerHTML =
+        "❌ Wrong answer. Try again!";
+    }
+
+}
+</script>
+
+</body>
+</html>

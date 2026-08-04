@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Final Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="end-page">
+
+    <h1>🎂 Happy Birthday ❤️</h1>
+
+    <p>
+        Wishing you a day filled with happiness, laughter, and amazing memories.
+        <br><br>
+        Thank you for being such a wonderful friend ✨
+        <br>
+        Hope this year brings you success, smiles, and everything you wish for.
+    </p>
+
+    <div class="heart">
+        ✨
+    </div>
+
+
+</div>
+
+<audio id="finalMusic" autoplay loop>
+    <source src="music/finalsong.mp3" type="audio/mp3">
+</audio>
+
+<script>
+window.addEventListener("load", function(){
+    let music = document.getElementById("finalMusic");
+    music.volume = 0.5;
+    music.play();
+});
+</script>
+<script>
+function playMusic(){
+    document.getElementById("finalMusic").play();
+}
+</script>
+
+</body>
+</html>
